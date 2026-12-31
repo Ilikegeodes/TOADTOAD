@@ -8,4 +8,6 @@ It's just a silly google form I made when I was bored, so u can do it while your
 
 ... Sometimes once in a blue moon we do something mildly interesting.
 
+Link:
+
 <a href="https://forms.gle/9bMnbvmW8XufVYS46"><img src="https://img.shields.io/badge/%20toad army!-419F52?style=plastic&textColor=white"> </a>
